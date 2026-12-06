@@ -1,0 +1,34 @@
+# IntelliJ IDEA 설정 파일
+.idea/
+*.iml
+
+# Java 컴파일 결과물
+out/
+*.class
+
+# Eclipse 설정 파일
+.classpath
+.project
+.settings/
+bin/
+
+# NetBeans 설정 파일
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# VS Code 설정 파일
+.vscode/
+
+# 운영체제 생성 파일
+.DS_Store
+Thumbs.db
+
+# 개인 일정 데이터
+/data/schedules.txt
+
+# 자동 테스트 생성 파일
+/data/schedules-test.txt
+/data/*.tmp
